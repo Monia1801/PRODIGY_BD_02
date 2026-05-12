@@ -1,0 +1,25 @@
+{
+  "name": "prodigy_bd_02",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+  "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Monia1801/PRODIGY_BD_02.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Monia1801/PRODIGY_BD_02/issues"
+  },
+  "homepage": "https://github.com/Monia1801/PRODIGY_BD_02#readme",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.2"
+  }
+}
